@@ -1236,14 +1236,15 @@
    "status": "verified",
    "sources": [
     "https://www.truckeehistory.org/hobart-mills.html",
-    "http://www.pacificng.com/template.php?page=roads%2Fnv%2Fsnwl%2Findex.htm"
+    "http://www.pacificng.com/template.php?page=roads%2Fnv%2Fsnwl%2Findex.htm",
+    "https://web.archive.org/web/20260217153208/http://www.pacificng.com/template.php?page=roads%2Fnv%2Fsnwl%2Findex.htm"
    ],
    "method": "secondary",
-   "checked": "2026-08-10",
+   "checked": "2027-01-01",
    "pages": [
     "docs/history.html"
    ],
-   "notes": ""
+   "notes": "2027-01-01 sweep: the pacificng.com source is unreachable for browsers (placeholder TLS certificate on its host); February 2026 Wayback snapshot added as a source. The truckeehistory.org source sits behind new site-wide bot protection but the site serves normal pages (a sibling page answered with full content this sweep)."
   },
   {
    "id": "ltrt-1900-1943",
@@ -1280,14 +1281,15 @@
    "claim": "The Truckee Lumber Company ran narrow-gauge logging lines from 1873; its Truckee mill closed in 1909.",
    "status": "verified",
    "sources": [
-    "https://www.pacificng.com/template.php?page=roads%2Fca%2Ftlco%2Findex.htm"
+    "https://www.pacificng.com/template.php?page=roads%2Fca%2Ftlco%2Findex.htm",
+    "https://web.archive.org/web/20260212182056/https://www.pacificng.com/template.php?page=roads%2Fca%2Ftlco%2Findex.htm"
    ],
    "method": "secondary",
-   "checked": "2026-08-10",
+   "checked": "2027-01-01",
    "pages": [
     "docs/history.html"
    ],
-   "notes": ""
+   "notes": "2027-01-01 sweep: pacificng.com serves its host's placeholder TLS certificate (sni.dreamhost.com, self-signed), so browsers refuse the page. Wayback captured it healthy in February 2026; snapshot added as a source and linked beside the citation on docs/history.html. Original URL kept; recheck next sweep."
   },
   {
    "id": "junction-configuration-2026",

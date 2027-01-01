@@ -8,3 +8,22 @@
 # citation on carries.html is confirmed by a July 2025 snapshot, so the block
 # is site-wide, not article-specific. Presumed alive behind the bot wall.
 https://www.trains.com/pro/freight/class-i/union-pacific-big-boy-no-4014-taking-weather-related-detour/
+# 2027-01-01: truckeehistory.org turned on site-wide bot protection since the
+# December sweep; challenges do not auto-clear from a cloud session. The site
+# itself is fine: truckee-train-depot.html answered 200 with full content in
+# the same probe run. Confirm these from a residential connection and clear.
+https://www.truckeehistory.org/railroading.html
+https://www.truckeehistory.org/hobart-mills.html
+https://www.truckeehistory.org/old-truckee-jail-museum.html
+https://www.truckeehistory.org/summit-tunnel-number-6.html
+https://www.truckeehistory.org/the-central-pacific-roundhouse-fire-of-1869.html
+https://www.truckeehistory.org/the-trout-creek-outrage.html
+# 2027-01-01: chamber site, challenge does not auto-clear from a cloud session
+# and the Wayback Machine has no capture of the page at all. Cited on
+# bigboy.html for the August 2025 whistle-stop. If it is gone locally too, the
+# event page may have aged off the chamber calendar; needs a replacement then.
+https://business.truckee.com/events/details/big-boy-4014-world-s-largest-steam-engine-truckee-whistlestop-83711
+# 2027-01-01: Cloudflare blocks this runner's address outright ("you have been
+# blocked"), which says nothing about a human reader; Wayback captured the page
+# healthy in September 2026. Cited on links.html.
+https://wx4.org/to/foam/maps/and_SouthernPacificTimetables.html
